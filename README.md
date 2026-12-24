@@ -21,4 +21,4 @@ Achou um erro, uma regra confusa ou tem uma ideia de Dom, poder ou módulo? Abra
 
 ## Licença
 
-O texto do sistema é licenciado sob [Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0)](LICENSE), de Charles Adriano Corrêa da Silva. Use, adapte e compartilhe dando crédito e mantendo a mesma licença nas obras derivadas.
+O texto do sistema é licenciado sob [Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0)](LICENSE), de Charles Corrêa. Use, adapte e compartilhe dando crédito e mantendo a mesma licença nas obras derivadas.
